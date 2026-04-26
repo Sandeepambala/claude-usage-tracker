@@ -2,6 +2,8 @@
 
 A lightweight browser extension that shows token count, cache timer, usage bars, live 80% usage warnings, and a real-time "last updated" timestamp on claude.ai — all in one clean row.
 
+![Claude Usage Tracker screenshot](./screenshot.png)
+
 ---
 
 ## Features
@@ -18,13 +20,13 @@ A lightweight browser extension that shows token count, cache timer, usage bars,
 
 ### Chrome / Edge / Chromium
 
-1. Download `claude-usage-tracker.zip`
+1. Download [claude-usage-tracker.zip](https://github.com/Sandeepambala/claude-usage-tracker/releases/latest/download/claude-usage-tracker.zip)
 2. Go to `chrome://extensions` and enable **Developer mode**
 3. Drag and drop the zip onto the page
 
 ### Firefox
 
-1. Download `claude-usage-tracker.xpi`
+1. Download [claude-usage-tracker.xpi](https://github.com/Sandeepambala/claude-usage-tracker/releases/latest/download/claude-usage-tracker.xpi)
 2. Drag it into any Firefox window and click **Add**
 
 ### Userscript
